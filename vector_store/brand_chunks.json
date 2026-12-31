@@ -1,0 +1,41 @@
+{
+  "embedding_model": "all-MiniLM-L6-v2",
+  "chunks": [
+    {
+      "id": 0,
+      "source_file": "01_Delivery_Policy.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Delivery Policy Standard delivery takes 2 to 3 working days in Lahore, Karachi, and Islamabad, and 4 to 5 working days in other cities across Pakistan. Delivery charges are Rs. 200 for orders below Rs. 3,000. Orders above Rs. 3,000 qualify for free nationwide shipping."
+    },
+    {
+      "id": 1,
+      "source_file": "02_Returns_and_Refunds.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Returns and Refunds Policy Customers can return unused items in original packaging within 7 days of delivery. Perfumes, innerwear, and final sale items cannot be returned or exchanged. Once the returned parcel is inspected, refunds are processed within 5 working days to your bank account or JazzCash/EasyPaisa wallet."
+    },
+    {
+      "id": 2,
+      "source_file": "03_Payment_Methods.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Payment Methods We accept Cash on Delivery (COD) up to Rs. 25,000, Visa and Mastercard debit/credit cards, Bank Transfers, JazzCash, and EasyPaisa. International cards are accepted for prepaid orders."
+    },
+    {
+      "id": 3,
+      "source_file": "04_Order_Tracking_Cancellation.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Order Tracking and Cancellation After dispatch, a tracking ID is sent via SMS and email. Orders can be cancelled within 12 hours of placement by messaging our support team. Once dispatched, orders cannot be cancelled."
+    },
+    {
+      "id": 4,
+      "source_file": "05_Warranty_Policy.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Warranty Policy Electronic accessories and smartwatches carry a 6-month brand replacement warranty covering manufacturing defects. Physical or water damage is not covered under warranty."
+    },
+    {
+      "id": 5,
+      "source_file": "06_Size_and_Exchange_Guide.pdf",
+      "page": 1,
+      "text": "ShopEasy Brand - Size Exchange Policy If an outfit does not fit, you can request one free size exchange within 7 days of receiving your order, subject to stock availability. Contact support@shopeasy.pk for exchange pickup."
+    }
+  ]
+}
